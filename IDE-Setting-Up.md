@@ -5,3 +5,13 @@ Visual Studio Code is an IDE developed by Microsoft. It is cross-platform, which
 1. You can download and install Visual Studio Code which includes the necessary extensions to work with Java. You can follow the installation with the following official tutorial by Microsoft: [Java in Visual Studio Code](https://code.visualstudio.com/docs/languages/java)
 
 <img width="1728" alt="VScode_Java" src="https://user-images.githubusercontent.com/92328398/205846205-eaa63cf5-cffd-4b80-aacf-07c68b503deb.png">
+
+2.  You must install the following extensions for Spring to work in VS Code. 
+* [Spring Boot Dashboard](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-boot-dashboard)
+* [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack)
+* [Spring Boot Tools](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-spring-boot)
+* [Spring Initializr Java Support](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-initializr)
+<img width="1728" alt="VSCode_Spring" src="https://user-images.githubusercontent.com/92328398/205849907-8cac8777-ed46-4768-b91d-96203f62f207.png">
+
+
+
