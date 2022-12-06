@@ -1,1 +1,1 @@
-Welcome to the Prueba wiki!
+[IDE Setting Up](https://github.com/ingarratia/Prueba/wiki/IDE-Setting-Up)
