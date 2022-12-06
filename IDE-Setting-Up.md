@@ -25,4 +25,12 @@ Visual Studio Code is an IDE developed by Microsoft. It is cross-platform, which
 
 <img width="1724" alt="VScode_runSpring" src="https://user-images.githubusercontent.com/92328398/205853819-aa22eb72-edfa-4c79-9d51-04611443de2e.png">
 
+&nbsp;
+
+4. You can configure the arguments at runtime by modifying the launch.json file in the "args" section and paste the next command
+
+```text 
+--spring.config.additional-location=/Users/YourUserName/secret/application.properties 
+```
+
 
